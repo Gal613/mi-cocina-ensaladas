@@ -1,20 +1,17 @@
-MI COCINA — PAQUETE INSTALABLE (PWA)
+MI COCINA — ARCHIVOS DE ACTUALIZACIÓN
 
-Contenido:
-- index.html: aplicación Mi Cocina 1.3
-- manifest.webmanifest: nombre, icono y configuración de instalación
-- sw.js: caché básica para abrir la aplicación sin conexión después de la primera carga
-- icons/: iconos para Android
+En el repositorio, los iconos PNG están en la raíz (al mismo nivel que index.html).
+Estos archivos ya están ajustados a esa ubicación.
 
-IMPORTANTE:
-Para instalarla como aplicación desde Chrome, estos archivos deben publicarse juntos en un sitio con HTTPS.
-Abrir index.html directamente desde Descargas NO permite instalar una PWA.
+Sube y reemplaza estos cuatro archivos existentes:
+- index.html
+- manifest.webmanifest
+- sw.js
+- LEEME.txt
 
-Cuando esté publicada:
-1. Abre la dirección del sitio en Chrome en Android.
-2. Abre el menú ⋮ de Chrome.
-3. Elige "Instalar aplicación" o "Agregar a pantalla principal".
-4. Confirma.
+NO borres ni reemplaces:
+- icon-192.png
+- icon-512.png
+- README.md
 
-Los datos de despensa y recetas personalizadas se guardan en el almacenamiento local del navegador/dispositivo.
-Haz una copia de tus recetas importantes antes de borrar datos del navegador o cambiar de dispositivo.
+Después, activa GitHub Pages desde Settings > Pages > Deploy from a branch > main > /(root) > Save.
